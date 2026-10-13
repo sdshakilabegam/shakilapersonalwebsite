@@ -10,7 +10,7 @@
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   color: #222;
   line-height: 1.6;
 }
@@ -27,7 +27,7 @@ a {
 
 /* ---------- Header ---------- */
 header {
-  background-color: #2F6690;
+  background-color: #2f6690;
   color: #fff;
   text-align: center;
   padding: 40px 20px;
@@ -41,7 +41,7 @@ header h1 {
 header p {
   font-size: 1rem;
   margin-bottom: 20px;
-  color: #DDEFFF;
+  color: #ddefff;
 }
 
 nav a {
@@ -62,7 +62,7 @@ section {
 }
 
 .alt-bg {
-  background-color: #F4F7FA;
+  background-color: #f4f7fa;
   max-width: 100%;
 }
 
@@ -74,7 +74,7 @@ section {
 
 h2 {
   font-size: 1.6rem;
-  color: #2F6690;
+  color: #2f6690;
   margin-bottom: 24px;
   text-align: center;
 }
@@ -90,7 +90,7 @@ h2 {
 .about-content img {
   width: 220px;
   border-radius: 8px;
-  border: 3px solid #2F6690;
+  border: 3px solid #2f6690;
 }
 
 .about-content div {
@@ -121,7 +121,7 @@ h2 {
 
 .skill-box {
   background: #fff;
-  border: 1px solid #DDE3EA;
+  border: 1px solid #dde3ea;
   border-radius: 8px;
   padding: 24px;
   width: 220px;
@@ -130,7 +130,7 @@ h2 {
 
 .skill-box i {
   font-size: 1.6rem;
-  color: #2F6690;
+  color: #2f6690;
   margin-bottom: 10px;
 }
 
@@ -154,7 +154,7 @@ h2 {
 
 .gallery-item {
   background: #fff;
-  border: 1px solid #DDE3EA;
+  border: 1px solid #dde3ea;
   border-radius: 8px;
   overflow: hidden;
   width: 280px;
@@ -169,7 +169,7 @@ h2 {
 .gallery-item h3 {
   font-size: 1rem;
   margin: 14px 14px 6px;
-  color: #2F6690;
+  color: #2f6690;
 }
 
 .gallery-item p {
@@ -196,7 +196,7 @@ h2 {
 }
 
 .contact-info i {
-  color: #2F6690;
+  color: #2f6690;
   margin-right: 8px;
 }
 
@@ -216,7 +216,7 @@ form label {
 form input,
 form textarea {
   padding: 10px;
-  border: 1px solid #DDE3EA;
+  border: 1px solid #dde3ea;
   border-radius: 6px;
   font-family: inherit;
   font-size: 0.95rem;
@@ -225,7 +225,7 @@ form textarea {
 form button {
   margin-top: 18px;
   padding: 12px;
-  background-color: #2F6690;
+  background-color: #2f6690;
   color: #fff;
   border: none;
   border-radius: 6px;
@@ -234,7 +234,7 @@ form button {
 }
 
 form button:hover {
-  background-color: #24506F;
+  background-color: #24506f;
 }
 
 #formMsg {
@@ -247,7 +247,7 @@ form button:hover {
 footer {
   text-align: center;
   padding: 20px;
-  background-color: #2F6690;
+  background-color: #2f6690;
   color: #fff;
   font-size: 0.85rem;
 }
